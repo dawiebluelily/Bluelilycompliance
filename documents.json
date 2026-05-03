@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ppra-code",
+    "title": "Property Practitioners Code of Conduct",
+    "description": "Code of Conduct under the Property Practitioners Act 22 of 2019.",
+    "status": "Effective 1 February 2022",
+    "file": "documents/property-practitioners-code-of-conduct.pdf",
+    "sourceLabel": "PPRA source",
+    "source": "https://theppra.org.za/disciplinaries/code_of_conduct_"
+  },
+  {
+    "id": "cpa",
+    "title": "Consumer Protection Act 68 of 2008",
+    "description": "Consolidated Act for consumer rights, fair marketing and consumer agreements.",
+    "status": "SAFLII consolidated - updated to 13 March 2015",
+    "file": "documents/consumer-protection-act-68-of-2008.pdf",
+    "sourceLabel": "SAFLII source",
+    "source": "https://www.saflii.org/za/legis/consol_act/cpa2008246/index.html"
+  },
+  {
+    "id": "fica",
+    "title": "Financial Intelligence Centre Act 38 of 2001",
+    "description": "Consolidated FIC Act for AML, CFT, reporting duties and accountable institutions.",
+    "status": "SAFLII consolidated - updated to 28 March 2025",
+    "file": "documents/financial-intelligence-centre-act-38-of-2001.pdf",
+    "sourceLabel": "SAFLII source",
+    "source": "https://www.saflii.org/za/legis/consol_act/fica382001243/"
+  },
+  {
+    "id": "rental-housing",
+    "title": "Rental Housing Act 50 of 1999",
+    "description": "Consolidated Act covering landlord, tenant, leases and Rental Housing Tribunal provisions.",
+    "status": "SAFLII consolidated - updated 5 November 2014; 2014 amendment shown as uncommenced",
+    "file": "documents/rental-housing-act-50-of-1999.pdf",
+    "sourceLabel": "SAFLII source",
+    "source": "https://www.saflii.org/za/legis/consol_act/rha1999171/index.html"
+  },
+  {
+    "id": "stsma",
+    "title": "Sectional Titles Schemes Management Act 8 of 2011",
+    "description": "Consolidated Act for bodies corporate and sectional title scheme management.",
+    "status": "SAFLII consolidated - updated to 7 October 2016",
+    "file": "documents/sectional-titles-schemes-management-act-8-of-2011.pdf",
+    "sourceLabel": "SAFLII source",
+    "source": "https://www.saflii.org/za/legis/consol_act/stsma8o2011356/"
+  },
+  {
+    "id": "stsma-regulations",
+    "title": "Sectional Titles Schemes Management Regulations 2016",
+    "description": "Management Rules, Conduct Rules and prescribed forms for sectional title schemes.",
+    "status": "Government Gazette 40335, Notice R.1231 of 7 October 2016",
+    "file": "documents/sectional-titles-schemes-management-regulations-2016.pdf",
+    "sourceLabel": "Gov.za source",
+    "source": "https://www.gov.za/documents/sectional-titles-schemes-management-act-regulations-sectional-titles-schemes-management"
+  }
+]

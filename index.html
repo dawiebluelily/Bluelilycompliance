@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Lily Compliance App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero brand-hero">
+      <div class="brand-logo-card">
+        <img src="assets/blue-lily-logo.jpg" alt="Blue Lily Properties logo" class="brand-logo" />
+      </div>
+      <div class="hero-copy">
+        <p class="kicker">Blue Lily SA</p>
+        <h1>Compliance App</h1>
+        <p class="hero-text">Select buyer or seller details to generate the FICA and transaction checklist. Download compliance documents directly, with source links available when a client asks for the original public source.</p>
+      </div>
+    </section>
+
+    <section id="selector" class="selector-card">
+      <div class="section-heading">
+        <p class="kicker">Client checklist selector</p>
+        <h2>FICA, Ownership and COC Requirements</h2>
+        <p>Select the client/entity type and property details. The app will show the documents to request.</p>
+      </div>
+
+      <div class="form-grid agent-grid">
+        <label>
+          Blue Lily Agent
+          <select id="agentSelect">
+            <option value="">Loading agents from Google Sheet...</option>
+          </select>
+        </label>
+
+        <label>
+          Agent Number
+          <input id="agentNumberInput" type="text" placeholder="Auto-filled from agent selection" readonly />
+        </label>
+
+        <label>
+          Agent Email
+          <input id="agentEmailInput" type="email" placeholder="Auto-filled from agent selection" readonly />
+        </label>
+
+        <label>
+          FFC Number
+          <input id="agentFfcInput" type="text" placeholder="Auto-filled from agent selection" readonly />
+        </label>
+      </div>
+
+      <p id="agentLoadStatus" class="sheet-note">Agent information loads from the connected Blue Lily Google Sheet.</p>
+
+      <div class="form-grid">
+        <label>
+          Buyer / Seller
+          <select id="roleSelect">
+            <option value="buyer">Buyer</option>
+            <option value="seller" selected>Seller</option>
+            <option value="full">Full transaction</option>
+          </select>
+        </label>
+
+        <label>
+          Client / Owner Type
+          <select id="clientTypeSelect"></select>
+        </label>
+
+        <label>
+          Property / Ownership Type
+          <select id="propertyTypeSelect"></select>
+        </label>
+
+        <label>
+          Province / Area
+          <select id="provinceSelect">
+            <option value="Gauteng" selected>Gauteng</option>
+            <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+            <option value="Western Cape">Western Cape</option>
+            <option value="City of Cape Town">City of Cape Town</option>
+            <option value="Other / Confirm">Other / Confirm with conveyancer</option>
+          </select>
+        </label>
+
+        <label>
+          Solar / Inverter Installed?
+          <select id="solarSelect">
+            <option value="No" selected>No</option>
+            <option value="Yes">Yes</option>
+          </select>
+        </label>
+
+        <label>
+          Electric Fence Installed?
+          <select id="electricFenceSelect">
+            <option value="No" selected>No</option>
+            <option value="Yes">Yes</option>
+          </select>
+        </label>
+
+        <label>
+          Gas Installed?
+          <select id="gasSelect">
+            <option value="No">No</option>
+            <option value="Yes" selected>Yes</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="selector-actions">
+        <button class="btn primary" type="button" id="copyChecklistBtn">Copy Checklist</button>
+        <button class="btn secondary" type="button" id="downloadChecklistBtn">Download PDF Checklist</button>
+        <button class="btn secondary" type="button" id="printChecklistBtn">Print Checklist</button>
+      </div>
+
+      <div id="checklistOutput" class="checklist-output" aria-live="polite"></div>
+
+      <p class="warning-note">Operational note: This is a practical document checklist. Always confirm final requirements with the appointed conveyancer, compliance officer, bank and the signed Offer to Purchase before giving final client advice.</p>
+    </section>
+
+    <section class="download-section">
+      <div class="section-heading">
+        <p class="kicker">Download centre</p>
+        <h2>Compliance Documents</h2>
+        <p>Each document has a direct PDF download and a source link.</p>
+      </div>
+      <label class="search-box" aria-label="Search compliance documents">
+        <input id="searchInput" type="search" placeholder="Search documents..." autocomplete="off" />
+      </label>
+      <section id="documentList" class="document-grid" aria-live="polite"></section>
+    </section>
+
+    <p class="footer-note">Keep the stored PDF copies updated by checking the source links. Source links open separately so clients can verify the public source when needed.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

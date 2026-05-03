@@ -1,0 +1,118 @@
+{
+  "ficaRequirements": [
+    {
+      "type": "Individual",
+      "title": "Individual FICA Requirements",
+      "documents": "• Copy of ID document for SA citizens, or passport for foreign nationals\n• Proof of residential address less than three months old, for example utility bill, store account statement, bank document with residential address, DSTV account or municipal letter\n• If the proof of residential address is not in the client's name, provide a third-party declaration confirming that the client shares the residential address, together with the third party's proof of ID and proof of residential address less than three months old\n• Copy of SARS document confirming income tax number\n• Copy of bank document confirming individual banking details, less than three months old"
+    },
+    {
+      "type": "Minor",
+      "title": "Minor FICA Requirements",
+      "documents": "• Copy of birth certificate, abridged or unabridged, or ID document\n• In the case of a guardian, provide documents confirming legal guardianship\n• Copy of SARS document confirming income tax number of the minor, if applicable\n• Proof of residential address less than three months old\n   ◦ As the parent or guardian, you may provide a declaration confirming that you share a residential address with the minor\n   ◦ The declaration may also confirm that the minor does not have a tax number, if applicable\n• Copy of ID document for SA citizens, or passport for foreign nationals, and proof of residential address of the parent or guardian\n• Copy of bank document confirming parent or guardian banking details, less than three months old"
+    },
+    {
+      "type": "Non-Resident Individual",
+      "title": "Non-Resident Individual FICA Requirements",
+      "documents": "• Copy of foreign ID document or passport\n• Proof of residential address less than three months old\n   ◦ If there is no proof in the client’s own name, provide a third-party declaration confirming shared residential address, plus the third party’s proof of ID and proof of residential address less than three months old\n• Document confirming tax registration number\n• Copy of bank document confirming foreign bank details of the individual, less than three months old\n• Product-specific note: for some investment products, payment to non-resident bank accounts may not be allowed; confirm with the conveyancer, bank or product provider where relevant"
+    },
+    {
+      "type": "Estate Late",
+      "title": "Estate Late FICA Requirements",
+      "documents": "• For the deceased, provide\n   ◦ Copy of death certificate\n   ◦ Copy of ID\n• Copy of bank document confirming bank details of the Estate Late account\n• Resolution if there is more than one executor\n• For the executor or executors, provide\n   ◦ Copy of ID\n   ◦ Copy of Letter of Executorship or Letter of Authority\n   ◦ Proof of residential address less than three months old\n   ◦ Copy of SARS document confirming the income tax number of the Deceased Estate, where the estate must be registered with SARS as a Deceased Estate"
+    },
+    {
+      "type": "Trust",
+      "title": "Trust FICA Requirements",
+      "documents": "• Copy of Trust Deed, including any Deeds of Amendment where applicable\n• Copy of Letter of Authority\n• Copy of SARS document confirming Income Tax or VAT registration number for the trust\n• Resolution signed by all trustees nominating the authorised signatory or representative\n• Copy of bank document confirming trust account banking details, less than three months old\n• For the authorised signatory or representative, each trustee, beneficiary and founder, provide\n   ◦ Copy of ID\n   ◦ Proof of residential address less than three months old\n• Proof of source of funds"
+    },
+    {
+      "type": "Company",
+      "title": "Company FICA Requirements",
+      "documents": "• Company CIPC registration documents\n• Proof of business address less than three months old, if different from registered address\n• Copy of SARS document confirming Income Tax or VAT registration number for the company\n• Resolution on company letterhead signed by all directors nominating authorised signatory or representative\n• Copy of bank document confirming company banking details, less than three months old\n• For the authorised signatory or representative and/or CEO, each director, and each person or corporation with a shareholding of 25% or more, provide\n   ◦ Copy of ID\n   ◦ Proof of residential address less than three months old\n• Register of shareholders or written statement showing the ownership and control structure of the company, including a shareholding diagram where required\n• Proof of source of funds"
+    },
+    {
+      "type": "Non-Resident Company",
+      "title": "Non-Resident Company FICA Requirements",
+      "documents": "• Copy of foreign company registration documents\n• Proof of business address less than three months old, if different from registered address\n• Document confirming tax registration number for the company\n• Resolution on company letterhead signed by all directors nominating one signatory or representative\n• Copy of bank document confirming foreign bank details of the company, less than three months old\n• For the authorised signatory or representative and/or CEO, each director, and each person or corporation with a shareholding of 25% or more in the company, provide\n   ◦ Copy of ID or passport\n   ◦ Proof of residential address less than three months old\n• Register of shareholders or written statement from the entity showing ownership and control structure of the company, including shareholding diagram\n• Proof of source of funds"
+    },
+    {
+      "type": "Close Corporation",
+      "title": "Close Corporation FICA Requirements",
+      "documents": "• Copy of Founding Statement CK1 and Certificate of Incorporation, plus CK2 for any amendments to the Founding Statement where applicable\n• Proof of business address less than three months old, if different from registered address\n• Copy of SARS document confirming Income Tax or VAT registration number for the Close Corporation\n• Resolution on the Close Corporation letterhead signed by all members nominating one signatory or representative\n• Copy of bank document confirming banking details of the Close Corporation account, less than three months old\n• For the authorised signatory or representative and each member, provide\n   ◦ Copy of ID\n   ◦ Proof of residential address less than three months old\n• Proof of source of funds"
+    },
+    {
+      "type": "Partnership",
+      "title": "Partnership FICA Requirements",
+      "documents": "• Copy of partnership agreement\n• Proof of business address less than three months old\n• Resolution signed by all partners nominating authorised signatory or representative\n• Copy of SARS document confirming Income Tax or VAT registration number for the partnership\n• Copy of bank document confirming banking details of partnership account, less than three months old\n• For the authorised signatory or representative and each partner, provide\n   ◦ Copy of ID\n   ◦ Proof of residential address less than three months old\n• Proof of source of funds"
+    },
+    {
+      "type": "Unincorporated Entity",
+      "title": "Unincorporated Entity FICA Requirements",
+      "documents": "• Copy of document confirming a list of all individuals who exercise control over the entity, such as constitution or similar founding document\n• Resolution signed by all individuals who exercise control over the entity nominating authorised signatory or representative\n• Proof of physical address for the entity, less than three months old\n• Copy of SARS document confirming Income Tax or VAT registration number for the entity\n• Copy of bank document confirming banking details of the entity account, less than three months old\n• For the authorised signatory or representative and each person exercising control, member or partner, provide\n   ◦ Copy of ID\n   ◦ Proof of residential address less than three months old\n• Proof of source of funds"
+    }
+  ],
+  "propertyRequirements": [
+    {
+      "type": "Full Title",
+      "title": "Full Title Property / Ownership Documents",
+      "documents": "• Title deed copy if available, or bond account details for bond cancellation instruction\n• Latest municipal rates account or rates statement\n• Seller property disclosure form and list of known defects\n• Approved building plans and occupation certificate if available or requested\n• Any warranties, guarantees or invoices for material improvements, roof work, solar, gas or major renovations if available\n• Lease agreement, rental schedule and tenant details if the property is tenanted\n• Compliance certificates applicable to the property features, as shown in the COC section\n• Conveyancer to request rates clearance figures and issue transfer documentation"
+    },
+    {
+      "type": "Full Title Estate / HOA",
+      "title": "Full Title Estate / HOA Property / Ownership Documents",
+      "documents": "• All Full Title documents\n• HOA constitution, MOI or estate rules\n• Estate conduct rules, architectural guidelines and access/security protocols\n• Latest HOA levy statement\n• HOA levy clearance or consent to transfer requirement\n• Details of arrears, special levies, penalties or pending HOA disputes\n• HOA managing agent, estate manager or chairperson contact details\n• Latest HOA budget or financial statements if requested by buyer, bank or conveyancer\n• Approved building plans and HOA approvals for additions or alterations, where applicable"
+    },
+    {
+      "type": "Sectional Title",
+      "title": "Sectional Title Property / Ownership Documents",
+      "documents": "• Title deed copy if available, or bond account details for bond cancellation instruction\n• Latest municipal rates account or rates statement\n• Latest levy statement from the managing agent or body corporate\n• Body corporate levy clearance figures and levy clearance certificate to be arranged through the conveyancer or managing agent\n• Current management rules and conduct rules\n• Latest approved budget and latest audited annual financial statements\n• Schedule of special levies, arrears, penalties or disputes, if any\n• Managing agent details and trustee or chairperson contact details\n• Insurance schedule and CSOS information if requested by buyer, bank or conveyancer\n• Sectional plan, participation quota schedule or unit details if available\n• Minutes of the latest AGM or trustee meetings if requested by the buyer or bank\n• Any trustee consent, body corporate consent or right of first refusal requirement in terms of the scheme rules"
+    },
+    {
+      "type": "Share Block",
+      "title": "Share Block Property / Ownership Documents",
+      "documents": "• Share block company registration documents and MOI or founding documents\n• Copy of share certificate or confirmation of shares allocated to the unit/right of use\n• Use agreement or occupation rights agreement applying to the unit\n• House rules, scheme rules and any use or occupation restrictions\n• Latest audited annual financial statements of the share block company\n• Statement by seller/company of any material changes since the latest financial statements, if applicable\n• Current levy/contribution statement and confirmation of arrears or special levies, if any\n• Statement setting out shares allocated to the relevant portion and any loan obligation or contribution attached to it\n• Directors, auditor, managing agent and company contact details\n• Insurance schedule and details of insurance cover for the property\n• Board/share block company consent to transfer, cession or share register update requirements\n• Any sectional title conversion documents or sectional plan inspection information where applicable"
+    },
+    {
+      "type": "Vacant Land",
+      "title": "Vacant Land Property / Ownership Documents",
+      "documents": "• Title deed copy if available, or bond account details for bond cancellation instruction\n• Latest municipal rates account or rates statement\n• Zoning certificate or zoning information if available\n• Approved building plans, estate design guidelines or municipal approvals if applicable\n• Surveyor general diagram or erf diagram if available\n• Services availability information for water, electricity, sewerage or access, if available\n• HOA rules and levy information if the land is inside an estate or HOA\n• Compliance certificates only where applicable to existing installations, structures, fencing or services"
+    },
+    {
+      "type": "Agricultural Holding / Farm",
+      "title": "Agricultural Holding / Farm Property / Ownership Documents",
+      "documents": "• Title deed copy if available, or bond account details for bond cancellation instruction\n• Latest municipal rates account or rates statement\n• Zoning, land use and agricultural holding information if available\n• Water rights, borehole documentation, servitudes or access rights if applicable\n• Approved building plans and occupation certificates for structures if available\n• Lease agreements, grazing agreements, staff accommodation arrangements or farm worker occupancy information if applicable\n• Compliance certificates applicable to electrical, gas, electric fence, solar or other installations\n• Environmental, conservation, estate or association rules if applicable"
+    }
+  ],
+  "cocRequirements": [
+    {
+      "appliesWhen": "Always",
+      "certificate": "Electrical Certificate of Compliance (COC)",
+      "note": "Electrical COC for the fixed electrical installation. This is normally required for transfer and must be valid for the transaction."
+    },
+    {
+      "appliesWhen": "Solar",
+      "certificate": "Solar / Inverter / PV Compliance Pack",
+      "note": "If solar, inverter, battery or PV equipment is installed, request updated electrical compliance documentation covering the solar/PV work, installer handover/commissioning documents, equipment specifications, warranties, and municipal/insurer approvals where required."
+    },
+    {
+      "appliesWhen": "Electric Fence",
+      "certificate": "Electric Fence System COC",
+      "note": "Required if the property has an electric fence, or if the electric fence has been modified."
+    },
+    {
+      "appliesWhen": "Gas",
+      "certificate": "Gas Certificate of Conformity",
+      "note": "Required if there is an LPG or gas installation, gas hob, gas geyser, gas fireplace or similar fixed gas installation."
+    },
+    {
+      "appliesWhen": "KZN / Western Cape",
+      "certificate": "Beetle / Wood-borer / Entomologist Certificate",
+      "note": "For KwaZulu-Natal and Western Cape transactions, include a beetle or wood-borer certificate where required by the OTP, bank, conveyancer or regional practice."
+    },
+    {
+      "appliesWhen": "City of Cape Town",
+      "certificate": "Water / Plumbing Certificate",
+      "note": "For City of Cape Town transfers, request the municipal water/plumbing compliance certificate where applicable."
+    }
+  ]
+}
